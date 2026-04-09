@@ -6,7 +6,19 @@ Build a simple book management API using FastAPI. Implement the 3 endpoints belo
 
 You need to implement **3 endpoints** for a book management system:
 
-### 1. GET `/books` - List all books
+
+### 1. POST `/books` - Create a new book
+**Request:** POST http://localhost:8000/books
+```json
+{
+  "title": "Brave New World",
+  "author": "Aldous Huxley",
+  "published_year": 1932,
+  "available": true
+}
+```
+
+### 2. GET `/books` - List all books
 **Request:** GET http://localhost:8000/books
 
 **Response (200 OK):**
@@ -20,17 +32,6 @@ You need to implement **3 endpoints** for a book management system:
     "available": true
   }
 ]
-```
-
-### 2. POST `/books` - Create a new book
-**Request:** POST http://localhost:8000/books
-```json
-{
-  "title": "Brave New World",
-  "author": "Aldous Huxley",
-  "published_year": 1932,
-  "available": true
-}
 ```
 
 **Response (201 Created):**
